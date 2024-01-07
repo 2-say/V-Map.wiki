@@ -10,7 +10,7 @@
 
 ### 일시적인 Branch
 
-* Feature/xxxx : 기능을 만들 브랜치 
+* feat/xxxx : 기능을 만들 브랜치 
 
 <br>
 
